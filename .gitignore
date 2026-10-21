@@ -1,0 +1,10 @@
+# private settings (Wi-Fi password, API key)
+firmware/seattle_link_tracker/secrets.h
+
+# build output
+firmware/test/build/
+__pycache__/
+*.pyc
+# KiCad local state
+fp-info-cache
+*.kicad_prl

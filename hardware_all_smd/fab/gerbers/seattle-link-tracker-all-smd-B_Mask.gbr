@@ -1,0 +1,40 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.4*%
+%TF.CreationDate,2026-10-20T22:57:14-07:00*%
+%TF.ProjectId,seattle-link-tracker-all-smd,73656174-746c-4652-9d6c-696e6b2d7472,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.4) date 2026-10-20 22:57:14*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,3.200000*%
+%ADD11C,2.000000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,H6*%
+X107000000Y-40000000D03*
+%TD*%
+%TO.C,H3*%
+X-37000000Y-166000000D03*
+%TD*%
+%TO.C,H5*%
+X-37000000Y-6000000D03*
+%TD*%
+%TO.C,H2*%
+X107000000Y166000000D03*
+%TD*%
+%TO.C,H1*%
+X-37000000Y166000000D03*
+%TD*%
+%TO.C,H4*%
+X60000000Y-166000000D03*
+%TD*%
+D11*
+%TO.C,J1*%
+X93000000Y-92000000D03*
+%TD*%
+M02*

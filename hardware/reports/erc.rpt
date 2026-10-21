@@ -1,0 +1,14 @@
+ERC report (2026-10-11T08:39:35-0700, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol '74AHCT1G125' doesn't match copy in library '74xGxx'
+    ; warning
+    @(109.22 mm, 144.78 mm): Symbol U2 [74AHCT1G125]
+[lib_symbol_mismatch]: Symbol '74AHCT1G125' doesn't match copy in library '74xGxx'
+    ; warning
+    @(109.22 mm, 195.58 mm): Symbol U3 [74AHCT1G125]
+[lib_symbol_mismatch]: Symbol '74AHCT1G125' doesn't match copy in library '74xGxx'
+    ; warning
+    @(109.22 mm, 246.38 mm): Symbol U4 [74AHCT1G125]
+
+ ** ERC messages: 3  Errors 0  Warnings 3
