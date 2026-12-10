@@ -18,7 +18,7 @@ deliberately cautious - follow them in order and stop at the first surprise.
 | 1 | SS14 Schottky, SMA | Feeds the XIAO from the 5 V rail without back-feeding USB |
 | 1 | 1812 resettable fuse, 3 A hold | |
 | 1 | 1000 uF 10 V (or 16 V) electrolytic, 8 mm, 3.5 mm pitch | |
-| 1 | DC barrel jack 5.5 x 2.1 mm (PJ-002A / DC-005 style), horizontal | **Centre positive** supply. Check with a meter that the pad marked `VIN` connects to the *centre pin* of your jack. |
+| 1 | DC barrel jack 5.5 x 2.1 mm (PJ-002A / DC-005 style), horizontal | **Center positive** supply. Check with a meter that the pad marked `VIN` connects to the *center pin* of your jack. |
 | 1 | 6 x 6 mm tactile switch, through-hole | MODE button |
 | 1 | 1x4 female header (optional) | I2C expansion (SDA D9, SCL D10, 3V3, GND) - not used by the firmware |
 | - | **5 V DC supply, 3 A** (more is fine) | |
@@ -92,9 +92,9 @@ jack and USB-C accessible on the right-hand edge (bottom right of the board when
 | Symptom | Likely cause |
 |---|---|
 | Board dead, 0 V on `+5V` | Supply polarity reversed (Q1 blocks it), jack pads not matching your jack, fuse F1 tripped |
-| LEDs show wrong colours or flicker | LED orientation, missing cap, marginal 5 V; check the 330 ohm resistor (R7-R9) |
+| LEDs show wrong colors or flicker | LED orientation, missing cap, marginal 5 V; check the 330 ohm resistor (R7-R9) |
 | A string lights only up to some LED | That LED (or the next) is not soldered / rotated |
-| Two LEDs light identically at the start of a string | A solder bridge between neighbouring pads |
+| Two LEDs light identically at the start of a string | A solder bridge between neighboring pads |
 | Everything amber, breathing | No data for 3 min: check Wi-Fi/credentials, serial output, API key / HTTP 429 |
 | Trains move the wrong way | Open an issue with a serial `s` dump; the tracker overrides the trip-id hint with measured movement within a minute or so |
 | Wi-Fi never connects | 2.4 GHz network required; SSID / password in `secrets.h` |

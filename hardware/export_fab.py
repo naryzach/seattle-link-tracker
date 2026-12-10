@@ -52,7 +52,7 @@ SUGGEST = {
     ("AO3401A", "SOT-23"): "AO3401A P-channel MOSFET, SOT-23 (any P-FET with Rds(on) < 100 mOhm at Vgs -4.5 V, Vds <= -12 V)",
     ("SS14", "D_SMA"): "SS14 1 A / 40 V Schottky, SMA (or SS34)",
     ("PTC 3A hold", "Fuse_1812_4532Metric"): "1812 resettable fuse (PTC), hold >= 3 A, rated >= 6 V",
-    ("1000uF 10V", "CP_Radial_D8.0mm_P3.50mm"): "1000 uF 10 V (or 16 V) aluminium electrolytic, 8 mm diameter, 3.5 mm lead pitch",
+    ("1000uF 10V", "CP_Radial_D8.0mm_P3.50mm"): "1000 uF 10 V (or 16 V) aluminum electrolytic, 8 mm diameter, 3.5 mm lead pitch",
     ("DC 5V 3A", "BarrelJack_Horizontal"): "DC-005 / PJ-002A style 5.5 x 2.1 mm barrel jack, PCB horizontal",
     ("MODE", "SW_PUSH_6mm"): "6 x 6 mm tactile switch, through-hole",
     ("I2C", "PinSocket_1x04_P2.54mm_Vertical"): "1x4 2.54 mm female header (optional - only for an I2C OLED/sensor)",

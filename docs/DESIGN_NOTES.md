@@ -50,7 +50,7 @@ Station coordinates are the mean of the platform coordinates published through O
   an immediate hint, measured movement is ground truth.
 - **Rendering**: heads are a one-LED-wide triangle so a train *glides* between LEDs; the tail is a short fade behind it
   (a Saturday afternoon already had 17 trains on the 79 LED steps of the 1 Line, so a long tail turns into a solid bar). Gamma 2.0, a master
-  brightness, and a current limiter based on ~20 mA per colour channel.
+  brightness, and a current limiter based on ~20 mA per color channel.
 - **Host-testable core**: `gtfs_rt.h`, `tracker.h`, `demo.h` have no Arduino dependencies, so the same files run in the
   PC test against real captures.
 
@@ -73,7 +73,7 @@ Station coordinates are the mean of the platform coordinates published through O
   pours, ~0.5 mohm per square, but not measured).
 - The shared `TEST` key is rate limited and could be withdrawn; use your own key (in `secrets.h`).
 - Trip-id direction numbering was observed on a Saturday and a Monday only; the movement check is the safety net.
-- Link vehicles standing at the same spot (or two lines on the trunk) mix colours; two trains in the same LED step look
+- Link vehicles standing at the same spot (or two lines on the trunk) mix colors; two trains in the same LED step look
   like one brighter dot.
 - At the terminals a train reverses: it keeps its position, the tail flips when its new trip's movement is measured.
 - Sounder, ST Express and Tacoma Link are filtered out. Adding the T Line or the Seattle streetcars means extending

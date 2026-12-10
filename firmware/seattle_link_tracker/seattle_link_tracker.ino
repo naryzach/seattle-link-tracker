@@ -174,7 +174,7 @@ static void show(const uint8_t f[LED_COUNT][3]) {
       out[i][c] = (uint8_t)v;
       sum += v;
     }
-  // power limiter: ~20 mA per colour channel at full scale plus ~1 mA idle per LED
+  // power limiter: ~20 mA per color channel at full scale plus ~1 mA idle per LED
   float mA = sum * 20.0f / 255.0f + LED_COUNT;
   if (mA > MAX_MILLIAMPS) {
     float k = (MAX_MILLIAMPS - LED_COUNT) / (mA - LED_COUNT);

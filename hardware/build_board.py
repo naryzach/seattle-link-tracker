@@ -43,7 +43,7 @@ EDGE_MARGIN = 0.8
 # In the flow frame (u along flow):  DIN(-0.875,-1.75)  VDD(+0.875,-1.75)  DOUT(+0.875,+1.75)  GND(-0.875,+1.75)
 PAD_U, PAD_V = 0.875, 1.75
 GND_VIA_V = 3.4       # GND via beyond the DOUT/GND pad column
-CAP_V = -4.3          # decoupling cap centre, on the VDD/DIN side
+CAP_V = -4.3          # decoupling cap center, on the VDD/DIN side
 CAP_VIA_V = -6.2
 
 
@@ -125,7 +125,7 @@ def load_fp(lib: str, name: str, ref: str, value: str, x: float, y: float, rot: 
     fp.SetOrientationDegrees(rot)
     fp.Reference().SetVisible(show_ref)
     fp.Value().SetVisible(False)
-    if strip_silk:   # the map art provides its own silkscreen; library outlines of neighbouring LEDs would touch
+    if strip_silk:   # the map art provides its own silkscreen; library outlines of neighboring LEDs would touch
         for it in fp.GraphicalItems():
             if it.GetLayer() == pcbnew.F_SilkS:
                 it.SetLayer(pcbnew.F_Fab)
@@ -189,7 +189,7 @@ def shape(kind: int, layer: int, a, b=None, w: float = 0.2, c=None, filled: bool
         s.SetStart(V(*a))
         s.SetEnd(V(*b))
     elif kind == pcbnew.SHAPE_T_CIRCLE:
-        s.SetStart(V(*a))                       # centre
+        s.SetStart(V(*a))                       # center
         s.SetEnd(V(a[0] + b, a[1]))             # radius
         s.SetFilled(filled)
     elif kind == pcbnew.SHAPE_T_ARC:

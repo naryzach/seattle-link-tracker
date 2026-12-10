@@ -64173,7 +64173,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "DC IN 5V 3A  (centre +)"
+	(gr_text "DC IN 5V 3A  (center +)"
 		(at 76 84 0)
 		(layer "F.SilkS")
 		(uuid "6a5701a1-05c9-49fe-a652-4c01f95f8354")

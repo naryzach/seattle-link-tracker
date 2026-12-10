@@ -4,7 +4,7 @@
 //  1. Each vehicle's latitude/longitude is projected onto its line (a polyline through the station
 //     coordinates) giving a position `s` in station units: 4.35 = 35% of the way from station 4 to 5.
 //  2. Direction of travel: the trip id carries a hint, and the vehicle's own movement between fixes
-//     overrides it as soon as it has moved a few dozen metres.
+//     overrides it as soon as it has moved a few dozen meters.
 //  3. Between feed updates the position is extrapolated at the train's measured speed and smoothed,
 //     so trains glide instead of hopping every 20 seconds.
 //  4. Each train is drawn on the LED chain as a bright head with a fading tail that trails BEHIND it.
@@ -29,7 +29,7 @@ struct LineGeom {
   const uint8_t* stepLed;           // LED number for every step
   const char* const* name;
   uint8_t r, g, b;
-  float x[LINE_MAX_STATIONS], y[LINE_MAX_STATIONS];   // projected station coordinates, metres
+  float x[LINE_MAX_STATIONS], y[LINE_MAX_STATIONS];   // projected station coordinates, meters
 };
 
 struct Train {

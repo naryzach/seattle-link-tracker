@@ -38,7 +38,7 @@
 #define DEFAULT_BRIGHTNESS_INDEX 1
 #define MAX_MILLIAMPS      1800               // the power limiter keeps total LED current below this
 #define MAP_GLOW_STATION   10                 // 0-255 dim white glow of idle station LEDs
-#define MAP_GLOW_TRACK     2                  // 0-255 faint line-coloured glow of idle track LEDs (0 = off)
+#define MAP_GLOW_TRACK     2                  // 0-255 faint line-colored glow of idle track LEDs (0 = off)
 #define TAIL_STEPS         2.2f               // length of the fading tail behind a moving train (LED steps)
 #define TAIL_GAIN          0.50f              // brightness of the tail relative to the head
 #define DISPLAY_SMOOTH_S   1.5f               // glide time-constant: larger = smoother, laggier
@@ -47,7 +47,7 @@
 #define BUTTON_PIN         D8                 // MODE button on the board (XIAO pin D8, to GND)
 // Which XIAO pin drives which LED string is set by the board: see STRINGn_PIN in board_map.h.
 
-// ---- Tracking behaviour --------------------------------------------------------------------
+// ---- Tracking behavior --------------------------------------------------------------------
 #define STALE_SECONDS      150     // ignore GPS fixes older than this
 #define TRAIN_TIMEOUT_MS   120000UL// forget a train that has vanished from the feed for this long
 #define OFFLINE_AFTER_MS   180000UL// show the "no data" animation if no good feed for this long

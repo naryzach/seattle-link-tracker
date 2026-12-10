@@ -7,7 +7,7 @@ the order the LEDs are daisy-chained.  `build_board.py` turns this into a KiCad 
 `export_firmware.py` turns the very same data into `board_map.h`, so the LED numbers the
 firmware lights can never drift away from the LEDs that were actually placed on the PCB.
 
-Board coordinates are millimetres, +x = east, +y = south (KiCad convention), and the
+Board coordinates are millimeters, +x = east, +y = south (KiCad convention), and the
 origin is the International District/Chinatown junction station.
 
 Network (verified against Sound Transit's live feed, October 2026):
@@ -24,7 +24,7 @@ from dataclasses import dataclass, field
 # Tunables (changing these regenerates a consistent board + firmware)
 # ----------------------------------------------------------------------------------------------
 D = 12.0          # default station pitch along a branch, mm
-K = 2             # track LEDs between two neighbouring stations (train "resolution")
+K = 2             # track LEDs between two neighboring stations (train "resolution")
 LED_PITCH_MIN = 3.6   # sanity floor for LED spacing, mm (cell geometry needs ~3.6)
 
 # ----------------------------------------------------------------------------------------------

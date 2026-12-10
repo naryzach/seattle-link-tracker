@@ -62782,7 +62782,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "DC IN 5V 3A (SMD, centre +)"
+	(gr_text "DC IN 5V 3A (SMD, center +)"
 		(at 70 84 0)
 		(layer "F.SilkS")
 		(uuid "b95c0268-f1a6-4ac4-8e60-7e93c9447add")

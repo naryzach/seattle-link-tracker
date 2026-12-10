@@ -99,10 +99,10 @@ Everything is regenerated from `hardware/link_layout.py` (stations, coordinates,
 `powershell -ExecutionPolicy Bypass -File build_all.ps1` (needs KiCad 9, Python 3, Visual Studio C++ tools). The script
 regenerates the schematic, PCB, firmware tables and fab files and re-runs every check.
 
-## Credits and licences
+## Credits and licenses
 
 Footprints and symbols come from the official KiCad libraries (CC-BY-SA 4.0 with the KiCad library exception). The XIAO
 socket's pad geometry follows Seeed Studio's published footprint. Train data: Sound Transit Open Transit Data via
 OneBusAway Puget Sound, subject to the [Transit Data Terms of Use](https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd).
-Line colours (1 Line `#3DAE2B`, 2 Line `#00A0DF`) are from Sound Transit's brand guidelines. This project is not affiliated
-with Sound Transit. No licence has been chosen for the code and board files yet - add one before you publish.
+Line colors (1 Line `#3DAE2B`, 2 Line `#00A0DF`) are from Sound Transit's brand guidelines. This project is not affiliated
+with Sound Transit. No license has been chosen for the code and board files yet - add one before you publish.

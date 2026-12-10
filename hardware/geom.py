@@ -1,7 +1,7 @@
 """
 Tiny 2-D geometry + obstacle database + grid A* router used by build_board.py.
 Pure Python (runs inside KiCad's bundled interpreter, which has no numpy).
-All units are millimetres.
+All units are millimeters.
 """
 from __future__ import annotations
 

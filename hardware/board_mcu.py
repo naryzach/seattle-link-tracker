@@ -215,7 +215,7 @@ def build_mcu(lay: L.Layout, info: dict) -> dict:
 
     # ---- silkscreen annotations for the controller area ----------------------------------------
     S = B.silk_text
-    S("DC IN 5V 3A  (centre +)", xb - 36.0, 84.0, 0, size=1.3, thick=0.18, just="left")
+    S("DC IN 5V 3A  (center +)", xb - 36.0, 84.0, 0, size=1.3, thick=0.18, just="left")
     S("USB-C: program / serial", XC - 13.0, YC - 12.5, 0, size=1.1, thick=0.15, just="left")
     for k, mx in enumerate((xb - 6.5, xb - 16.5, xb - 26.5)):
         S(f"D{k}>" + L.STRING_NAMES[pin_to_string[f'D{k}']], mx - 6.5, my - 9.0, 0, size=1.0, thick=0.14, just="left")

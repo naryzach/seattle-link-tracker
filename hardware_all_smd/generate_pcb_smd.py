@@ -246,7 +246,7 @@ def build_mcu_smd(lay: L.Layout, info: dict) -> dict:
 
     # silkscreen annotations
     S_ = B.silk_text
-    S_("DC IN 5V 3A (SMD, centre +)", xb - 42.0, 84.0, 0, size=1.3, thick=0.18, just="left")
+    S_("DC IN 5V 3A (SMD, center +)", xb - 42.0, 84.0, 0, size=1.3, thick=0.18, just="left")
     S_("USB-C: program / serial", XC - 13.0, YC - 12.5, 0, size=1.1, thick=0.15, just="left")
     for k, mx in enumerate((xb - 6.5, xb - 16.5, xb - 26.5)):
         S_(f"D{k}>" + L.STRING_NAMES[pin_to_string[f'D{k}']], mx - 6.5, my - 9.0, 0, size=1.0, thick=0.14, just="left")

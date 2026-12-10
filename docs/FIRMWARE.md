@@ -26,7 +26,7 @@ If `secrets.h` is missing, `config.h` falls back to an empty SSID and the shared
 | `POLL_INTERVAL_MS` | Fetch period (default 20 s; the feed refreshes about every 10-30 s). Backs off automatically after errors |
 | `BRIGHTNESS_LEVELS`, `DEFAULT_BRIGHTNESS_INDEX` | Master brightness steps the button cycles through (stored in flash) |
 | `MAX_MILLIAMPS` | Power limiter: the whole picture is scaled down if its estimated current exceeds this (default 1800) |
-| `MAP_GLOW_STATION`, `MAP_GLOW_TRACK` | How bright the idle map is (stations dim white; track LEDs faintly line-coloured). Set `MAP_GLOW_TRACK 0` for a fully dark map |
+| `MAP_GLOW_STATION`, `MAP_GLOW_TRACK` | How bright the idle map is (stations dim white; track LEDs faintly line-colored). Set `MAP_GLOW_TRACK 0` for a fully dark map |
 | `TAIL_STEPS`, `TAIL_GAIN` | Length (in LED steps) and brightness of the tail behind each train. Shorter = tidier at rush hour |
 | `DISPLAY_SMOOTH_S` | Glide time constant |
 | `STALE_SECONDS`, `TRAIN_TIMEOUT_MS`, `OFFLINE_AFTER_MS` | When to ignore old GPS fixes / forget a train / show the "no data" animation |
